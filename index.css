@@ -1,0 +1,7 @@
+/* App styles - Tailwind loaded via CDN in index.html */
+
+/* Mobile: smooth momentum scroll on iOS */
+html {
+  -webkit-overflow-scrolling: touch;
+}
+

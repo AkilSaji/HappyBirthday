@@ -1,0 +1,7 @@
+{
+  "name": "The Journey - Aswathy's 23rd",
+  "description": "A cinematic, interactive storytelling experience themed around a train journey for a birthday wish.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
